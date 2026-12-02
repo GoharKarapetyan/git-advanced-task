@@ -5,6 +5,6 @@ This is line 4
 Git_1 second change - line 5
 Git_1 second change - line 6
 This is line 7
-This is line 8
-This is line 9
+Folder2 change - line 8
+Folder2 change - line 9
 This is line 10
