@@ -1,7 +1,9 @@
 Second file line 1
 Git_1 version - line 2
+Git_2 version - line 2
 Second file line 3
 Git_1 version - line 4
+Git_2 version - line 4
 Second file line 5
 Second file line 6
 Second file line 7
